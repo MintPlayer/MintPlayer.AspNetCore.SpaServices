@@ -1,0 +1,86 @@
+{
+  "contractVersion": 1,
+  "kind": "plan",
+  "planId": "204431316-26-1",
+  "expectedSha": "d92a4778920fba242533daa53a953dde11fefe50",
+  "groups": [
+    {
+      "group": "MintPlayer.Versioning.MSBuild",
+      "items": [
+        {
+          "depName": "MintPlayer.Versioning.MSBuild",
+          "packageName": "MintPlayer.Versioning.MSBuild",
+          "ecosystem": "nuget",
+          "datasource": "nuget",
+          "manager": "nuget",
+          "depType": "nuget",
+          "packageFile": "Directory.Build.props",
+          "lockFiles": [],
+          "currentValue": "1.3.0",
+          "newValue": "1.3.2",
+          "newVersion": "1.3.2",
+          "updateType": "patch"
+        }
+      ]
+    },
+    {
+      "group": "WebMarkupMin.AspNetCoreLatest",
+      "items": [
+        {
+          "depName": "WebMarkupMin.AspNetCoreLatest",
+          "packageName": "WebMarkupMin.AspNetCoreLatest",
+          "ecosystem": "nuget",
+          "datasource": "nuget",
+          "manager": "nuget",
+          "depType": "nuget",
+          "packageFile": "Demo/Prerendering/Demo.Web/Demo.Web.csproj",
+          "lockFiles": [],
+          "currentValue": "2.24.0",
+          "newValue": "2.24.2",
+          "newVersion": "2.24.2",
+          "updateType": "patch"
+        }
+      ]
+    },
+    {
+      "group": "coverlet.collector",
+      "items": [
+        {
+          "depName": "coverlet.collector",
+          "packageName": "coverlet.collector",
+          "ecosystem": "nuget",
+          "datasource": "nuget",
+          "manager": "nuget",
+          "depType": "nuget",
+          "packageFile": "MintPlayer.AspNetCore.SpaServices.Tests/MintPlayer.AspNetCore.SpaServices.Tests.csproj",
+          "lockFiles": [],
+          "currentValue": "10.1.0",
+          "newValue": "10.1.1",
+          "newVersion": "10.1.1",
+          "updateType": "patch"
+        }
+      ]
+    },
+    {
+      "group": "npm",
+      "items": [
+        {
+          "depName": "npm",
+          "packageName": "npm",
+          "ecosystem": "npm",
+          "datasource": "npm",
+          "manager": "npm",
+          "depType": "packageManager",
+          "packageFile": "Demo/Xsrf/ClientApp/package.json",
+          "lockFiles": [
+            "Demo/Xsrf/ClientApp/package-lock.json"
+          ],
+          "currentValue": "10.9.10",
+          "newValue": "10.9.11",
+          "newVersion": "10.9.11",
+          "updateType": "patch"
+        }
+      ]
+    }
+  ]
+}
